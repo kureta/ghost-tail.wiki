@@ -1,6 +1,6 @@
 Contributors must adhere to the following style guides:
 
-* asdasd
+* [Semantic Versioning](Semantic Versioning)
 * asdasd
 * asdasd
 * asdasd

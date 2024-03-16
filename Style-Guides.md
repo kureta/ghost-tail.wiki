@@ -1,4 +1,4 @@
-# Semantic Versioning
+## Semantic Versioning
 
 Given a version number MAJOR.MINOR.PATCH, increment the:
 
@@ -10,7 +10,7 @@ Additional labels for pre-release and build metadata are available as extensions
 
 For more information, refer to [semver.org](https://semver.org/)
 
-# Conventional Commits
+## Conventional Commits
 
 The Conventional Commits specification is a lightweight convention on top of commit messages. It provides an easy set of rules for creating an explicit commit history; which makes it easier to write automated tools on top of. This convention dovetails with [SemVer](http://semver.org/), by describing the features, fixes, and breaking changes made in commit messages.
 
@@ -28,7 +28,7 @@ The commit message should be structured as follows:
 
 ---
 
-## Type
+### Type
 Must be one of the following:
 
 * **build**: Changes that affect the build system or external dependencies (example scopes: gulp, broccoli, npm)
@@ -41,7 +41,7 @@ Must be one of the following:
 * **style**: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
 * **test**: Adding missing tests or correcting existing tests
 
-## Scope
+### Scope
 Must be one of the following:
 
 * **ML Model**
@@ -49,7 +49,7 @@ Must be one of the following:
 * **MIDI feature extractor**
 * **UI**
 
-## Why Use Conventional Commits
+### Why Use Conventional Commits
 
 - Automatically generating CHANGELOGs.
 - Automatically determining a semantic version bump (based on the types of commits landed).
@@ -59,9 +59,9 @@ Must be one of the following:
 
 For more information, refer to [www.conventionalcommits.org](https://www.conventionalcommits.org/en/v1.0.0/)
 
-# Keep a Changelog
+## Keep a Changelog
 
-## Guiding Principles
+### Guiding Principles
 
 - Changelogs are _for humans_, not machines.
 - There should be an entry for every single version.
@@ -71,7 +71,7 @@ For more information, refer to [www.conventionalcommits.org](https://www.convent
 - The release date of each version is displayed.
 - Mention whether you follow [Semantic Versioning](https://semver.org/).
 
-### Types of changes
+#### Types of changes
 
 - `Added` for new features.
 - `Changed` for changes in existing functionality.
@@ -80,26 +80,26 @@ For more information, refer to [www.conventionalcommits.org](https://www.convent
 - `Fixed` for any bug fixes.
 - `Security` in case of vulnerabilities.
 
-### Keep an `Unreleased` section at the top to track upcoming changes.
+#### Keep an `Unreleased` section at the top to track upcoming changes.
 
 This serves two purposes:
 
 - People can see what changes they might expect in upcoming releases
 - At release time, you can move the `Unreleased` section changes into a new release version section.
 
-### Deprecations
+#### Deprecations
 
 If you do nothing else, list deprecations, removals, and any breaking changes in your changelog.
 
-### Dates
+#### Dates
 
 Use ISO standard dates (2023-12-31)
 
-### What should the changelog file be named?
+#### What should the changelog file be named?
 
 Call it `CHANGELOG.md`. Some projects use `HISTORY`, `NEWS` or `RELEASES`.
 
-### What about GitHub Releases?
+#### What about GitHub Releases?
 
 It's a great initiative. [Releases](https://docs.github.com/en/github/administering-a-repository/releasing-projects-on-github/managing-releases-in-a-repository) can be used to turn simple git tags (for example a tag named `v1.0.0`) into rich release notes by manually adding release notes or it can pull annotated git tag messages and turn them into notes.
 
